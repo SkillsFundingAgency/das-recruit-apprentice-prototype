@@ -1,0 +1,27 @@
+[
+    {
+      "id": 1,
+      "name": "ABC Opticians",
+      "address": "Cheylesmore House, 5 Quinton Rd, Coventry CV1 2WT"
+    },
+    {
+      "id": 2,
+      "name": "XYZ Tech Solutions",
+      "address": "Earlsdon Park, 53-55 Butts Road, Coventry CV1 3BH"
+    },
+    {
+      "id": 3,
+      "name": "Global Retailers Ltd",
+      "address": "123 High Street, London EC1A 1BB"
+    },
+    {
+      "id": 4,
+      "name": "Green Energy Co.",
+      "address": "456 Green Lane, Manchester M1 2AB"
+    },
+    {
+      "id": 5,
+      "name": "HealthCare Services",
+      "address": "789 Wellness Way, Birmingham B1 2CD"
+    }
+  ]

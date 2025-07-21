@@ -1,0 +1,16 @@
+{% extends "/layouts/employer.html" %}
+{% set logged_in = true %}
+{% set section = "recruit" %}
+
+{% block content %}
+  <div class="govuk-grid-row">
+    <div class="govuk-grid-column-two-thirds">
+      <form novalidate method="post" action="employer">
+        <div class="govuk-button-group">
+          <button type="submit" class="govuk-button save-button">Save and continue</button>
+          <a class="govuk-link govuk-link--no-visited-state" href="task-list">Cancel</a>
+        </div>
+      </form>
+    </div>
+  </div>
+{% endblock %}

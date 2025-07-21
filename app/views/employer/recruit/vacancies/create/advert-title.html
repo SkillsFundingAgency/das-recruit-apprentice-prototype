@@ -1,0 +1,44 @@
+{% extends "/layouts/employer.html" %}
+{% set logged_in = true %}
+{% set section = "recruit" %}
+
+{% block content %}
+  <div class="govuk-grid-row">
+    <div class="govuk-grid-column-two-thirds">
+      <form novalidate method="post" action="employer">
+        <div class="govuk-character-count" data-module="govuk-character-count" data-maxlength="100">
+          <div class="govuk-form-group">
+            <h1 class="govuk-label-wrapper">
+              <label class="govuk-label govuk-label--xl" for="advertTitle">
+                What do you want to call this advert?
+              </label>
+            </h1>
+            <p class="govuk-body">
+              To make sure your advert appears in search results, use a title that relates to the apprenticeship
+              training.
+            </p>
+
+            <div id="advertTitle-hint" class="govuk-hint">
+              You must include the word ‘apprentice’ or ‘apprenticeship’.
+            </div>
+            <input
+              class="govuk-input govuk-js-character-count"
+              type="text"
+              id="advertTitle"
+              aria-describedby="advertTitle-info advertTitle-hint"
+              name="create[title]"
+              value="{{ data['create']['title'] }}"
+            />
+          </div>
+          <div id="advertTitle-info" class="govuk-hint govuk-character-count__message" aria-live="polite">
+            You can enter up to 100 characters
+          </div>
+        </div>
+        <div class="govuk-button-group">
+          <button type="submit" class="govuk-button save-button">Save and continue</button>
+          <a class="govuk-link govuk-link--no-visited-state" href="task-list">Cancel</a>
+        </div>
+      </form>
+    </div>
+  </div>
+{% endblock %}

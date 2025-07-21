@@ -1,0 +1,14 @@
+{
+  "name": "Michael Peters",
+  "email": "michael.peters@inteltech.uk",
+  "telephone": "+44 7500 112233",
+  "address": {
+    "line1": "27 Greenbank Road",
+    "line2": "",
+    "city": "Manchester",
+    "postcode": "M20 4YH",
+    "country": "United Kingdom"
+  },
+  "company": "IntelTech Solutions Ltd",
+  "accountID": "P9I8IS"
+}

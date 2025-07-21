@@ -1,0 +1,31 @@
+{% from "govuk/components/radios/macro.njk" import govukRadios %}
+{% extends "/layouts/employer.html" %}
+{% set logged_in = true %}
+{% set section = "recruit" %}
+
+{% block content %}
+  <div class="govuk-grid-row">
+    <div class="govuk-grid-column-two-thirds">
+      <form action="course" method="post" novalidate>
+        <span class="govuk-caption-xl">{{ data.advertTitle }}</span>
+        {{
+          govukRadios({
+            name: "create[employer]",
+            fieldset: {
+            legend: {
+              text: "Which organisation is this advert for?",
+              isPageHeading: true,
+              classes: "govuk-fieldset__legend--xl"
+            }
+          },
+          items: data.employersRadios(data['create']['employer'])
+          })
+        }}
+        <div class="govuk-button-group">
+          <button type="submit" class="govuk-button save-button">Save and continue</button>
+          <a class="govuk-link govuk-link--no-visited-state" href="task-list">Cancel</a>
+        </div>
+      </form>
+    </div>
+  </div>
+{% endblock %}

@@ -1,0 +1,171 @@
+{% extends "/layouts/employer.html" %}
+{% set logged_in = true %}
+{% set section = "recruit" %}
+{% block content %}
+  <div class="govuk-grid-row">
+    <div class="govuk-grid-column-two-thirds">
+      <h1 class="govuk-heading-xl">Create an apprenticeship advert</h1>
+      <ol class="das-task-list">
+        <li>
+          <h2 class="das-task-list__section">
+            <span class="das-task-list__section-number">1. </span>
+            <span class="das-task-list__section-heading">Advert summary</span>
+            <span class="das-task-list__section-status">
+              <strong class="govuk-tag das-task-list__section-tag govuk-tag--grey">Not started</strong>
+            </span>
+          </h2>
+          <ul class="das-task-list__items">
+            <li class="das-task-list__item">
+              <a class="govuk-link govuk-link--no-visited-state" href="advert-title"> Advert title </a>
+            </li>
+
+            <li class="das-task-list__item">
+              {% if data.advertTitle %}
+                <a class="govuk-link govuk-link--no-visited-state" href="employer"> Name of organisation </a>
+              {% else %}
+                <span>Name of organisation</span>
+              {% endif %}
+            </li>
+
+            <li class="das-task-list__item">
+              {% if data.advertEmployer %}
+                <a class="govuk-link govuk-link--no-visited-state" href="course"> Training course </a>
+              {% else %}
+                <span>Training course</span>
+              {% endif %}
+            </li>
+
+            <li class="das-task-list__item">
+              <span>Training provider</span>
+            </li>
+
+            <li class="das-task-list__item">
+              <span>Summary of the apprenticeship</span>
+            </li>
+
+            <li class="das-task-list__item">
+              <span>What the apprentice will do at work</span>
+            </li>
+
+            <li class="das-task-list__item">
+              <span>How the apprentice will train</span>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <h2 class="das-task-list__section">
+            <span class="das-task-list__section-number">2. </span>
+            <span class="das-task-list__section-heading">Employment details</span>
+            <span class="das-task-list__section-status">
+              <strong class="govuk-tag das-task-list__section-tag govuk-tag--grey">Not started</strong>
+            </span>
+          </h2>
+          <ul class="das-task-list__items">
+            <li class="das-task-list__item">
+              <span>Closing and start dates</span>
+            </li>
+
+            <li class="das-task-list__item">
+              <span>Duration and working hours</span>
+            </li>
+
+            <li class="das-task-list__item">
+              <span>Pay rate and benefits</span>
+            </li>
+
+            <li class="das-task-list__item">
+              <span>Number of positions</span>
+            </li>
+
+            <li class="das-task-list__item">
+              <span>Locations</span>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <h2 class="das-task-list__section">
+            <span class="das-task-list__section-number">3. </span>
+            <span class="das-task-list__section-heading">Requirements and prospects</span>
+            <span class="das-task-list__section-status">
+              <strong class="govuk-tag das-task-list__section-tag govuk-tag--grey">Not started</strong>
+            </span>
+          </h2>
+          <ul class="das-task-list__items">
+            <li class="das-task-list__item">
+              <span>Skills</span>
+            </li>
+
+            <li class="das-task-list__item">
+              <span>Qualifications</span>
+            </li>
+
+            <li class="das-task-list__item">
+              <span>Future prospects</span>
+            </li>
+
+            <li class="das-task-list__item">
+              <span>Other things to consider</span>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <h2 class="das-task-list__section">
+            <span class="das-task-list__section-number">4. </span>
+            <span class="das-task-list__section-heading">About the employer</span>
+            <span class="das-task-list__section-status">
+              <strong class="govuk-tag das-task-list__section-tag govuk-tag--grey">Not started</strong>
+            </span>
+          </h2>
+          <ul class="das-task-list__items">
+            <li class="das-task-list__item">
+              <span>Name of employer on advert</span>
+            </li>
+
+            <li class="das-task-list__item">
+              <span>Employer information</span>
+            </li>
+
+            <li class="das-task-list__item">
+              <span>Contact details</span>
+            </li>
+
+            <li class="das-task-list__item">
+              <span>Website for applications</span>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <h2 class="das-task-list__section">
+            <span class="das-task-list__section-number">5. </span>
+            <span class="das-task-list__section-heading">Application questions</span>
+            <span class="das-task-list__section-status">
+              <strong class="govuk-tag das-task-list__section-tag govuk-tag--grey">Not started</strong>
+            </span>
+          </h2>
+          <ul class="das-task-list__items">
+            <li class="das-task-list__item">
+              <span>Application questions on Find an apprenticeship</span>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <h2 class="das-task-list__section">
+            <span class="das-task-list__section-number">6. </span>
+            <span class="das-task-list__section-heading">Check and submit your advert</span>
+            <span class="das-task-list__section-status">
+              <strong class="govuk-tag das-task-list__section-tag govuk-tag--grey">Not started</strong>
+            </span>
+          </h2>
+          <ul class="das-task-list__items">
+            <li class="das-task-list__item">
+              <span>Check your answers and submit your advert</span>
+            </li>
+          </ul>
+        </li>
+      </ol>
+      <hr class="govuk-section-break govuk-section-break--l govuk-section-break--visible" />
+      <p class="govuk-heading-s">No longer need this advert?</p>
+      <a class="govuk-button govuk-button--warning" href="" data-automation="delete-button">Delete advert</a>
+    </div>
+  </div>
+{% endblock %}
