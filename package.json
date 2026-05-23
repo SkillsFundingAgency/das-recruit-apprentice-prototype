@@ -10,7 +10,7 @@
     "@govuk-prototype-kit/step-by-step": "2.2.3",
     "@govuk-prototype-kit/task-list": "2.0.0",
     "govuk-frontend": "5.11.0",
-    "govuk-prototype-kit": "13.17.0",
+    "govuk-prototype-kit": "13.20.1",
     "prettier": "^3.6.2"
   },
   "devDependencies": {
